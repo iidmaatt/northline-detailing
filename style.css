@@ -208,12 +208,13 @@ img {
   animation: reveal-brand 1.3s ease-out 3.55s forwards;
 }
 
-.hero-eyebrow,
-.section-eyebrow {
-  font-size: 10px;
+.hero-eyebrow {
+  color: #FF784F;
+  text-shadow:
+    0 0 5px rgba(255,120,79,0.8),
+    0 0 14px rgba(230,91,50,0.65),
+    0 2px 8px rgba(0,0,0,1);
   font-weight: 700;
-  letter-spacing: 4px;
-  color: var(--orange);
 }
 
 
@@ -246,15 +247,13 @@ img {
 }
 
 .hero-tagline {
-  margin-top: 38px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 5px;
-  color: #fff;
+  color: #FFFFFF;
   text-shadow:
-    0 0 10px rgba(255,255,255,0.4),
-    0 0 20px rgba(230,91,50,0.35),
-    0 3px 12px rgba(0,0,0,0.95);
+    0 0 5px rgba(255,255,255,0.75),
+    0 0 15px rgba(255,255,255,0.45),
+    0 0 28px rgba(230,91,50,0.35),
+    0 3px 12px rgba(0,0,0,1);
+  font-weight: 700;
 }
 
 .hero-button {
