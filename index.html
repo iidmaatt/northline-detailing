@@ -44,24 +44,45 @@
 
   <div class="hero-image"></div>
   <div class="hero-dark-overlay"></div>
- <div class="hero-reflection">
+<div class="hero-reflection">
   <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
     <defs>
       <linearGradient id="reflection-gradient">
-        <stop offset="0%" stop-color="white" stop-opacity="0"/>
-        <stop offset="45%" stop-color="white" stop-opacity="0.15"/>
-        <stop offset="50%" stop-color="white" stop-opacity="0.8"/>
-        <stop offset="55%" stop-color="white" stop-opacity="0.15"/>
-        <stop offset="100%" stop-color="white" stop-opacity="0"/>
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+        <stop offset="42%" stop-color="#ffffff" stop-opacity="0.08"/>
+        <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+        <stop offset="58%" stop-color="#ffffff" stop-opacity="0.08"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
       </linearGradient>
+
+      <mask id="car-reflection-mask">
+        <rect width="1200" height="600" fill="black"/>
+        <path
+          d="M 90 365
+             L 170 345
+             L 255 290
+             L 365 250
+             L 510 245
+             L 625 270
+             L 750 300
+             L 910 310
+             L 1040 345
+             L 1100 375
+             L 1090 410
+             L 100 410 Z"
+          fill="white"
+        />
+      </mask>
     </defs>
-    <path
-      d="M 0 0 L 1200 0 L 1200 600 L 0 600 Z"
+
+    <rect
+      width="1200"
+      height="600"
       fill="url(#reflection-gradient)"
+      mask="url(#car-reflection-mask)"
     />
   </svg>
 </div>
-
   <div class="hero-content">
     <p class="hero-eyebrow">AUTOMOTIVE DETAILING / EST. 2026</p>
 
