@@ -216,6 +216,7 @@ img {
   color: var(--orange);
 }
 
+
 .hero-title {
   margin-top: 24px;
   font-family: var(--heading-font);
@@ -223,7 +224,12 @@ img {
   font-weight: 800;
   letter-spacing: 3px;
   line-height: 0.78;
-  text-shadow: 0 5px 35px rgba(0,0,0,0.35);
+  color: #fff;
+  text-shadow:
+    0 2px 5px rgba(255,255,255,0.35),
+    0 0 18px rgba(255,255,255,0.28),
+    0 0 40px rgba(230,91,50,0.45),
+    0 8px 30px rgba(0,0,0,0.95);
 }
 
 .hero-title span {
@@ -232,7 +238,11 @@ img {
   font-size: 0.38em;
   font-weight: 600;
   letter-spacing: 14px;
-  color: var(--silver);
+  color: #E65B32;
+  text-shadow:
+    0 0 8px rgba(230,91,50,0.8),
+    0 0 22px rgba(230,91,50,0.55),
+    0 4px 15px rgba(0,0,0,0.95);
 }
 
 .hero-tagline {
@@ -240,6 +250,11 @@ img {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 5px;
+  color: #fff;
+  text-shadow:
+    0 0 10px rgba(255,255,255,0.4),
+    0 0 20px rgba(230,91,50,0.35),
+    0 3px 12px rgba(0,0,0,0.95);
 }
 
 .hero-button {
@@ -248,12 +263,18 @@ img {
   gap: 35px;
   margin-top: 45px;
   padding: 19px 25px;
-  border: 1px solid rgba(255,255,255,0.55);
+  border: 1px solid rgba(230,91,50,0.9);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 2px;
+  color: #fff;
+  background: rgba(15,17,19,0.55);
+  box-shadow:
+    0 0 18px rgba(230,91,50,0.3),
+    0 5px 25px rgba(0,0,0,0.65);
   transition: background 0.3s ease, border-color 0.3s ease;
 }
+
 
 .hero-button span {
   color: var(--orange);
