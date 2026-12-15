@@ -155,7 +155,7 @@ img {
 .hero-image {
   position: absolute;
   inset: 0;
-  background: url("https://images.pexels.com/photos/6969032/pexels-photo-6969032.jpeg?cs=srgb&dl=pexels-svjae-6969032.jpg&fm=jpg") center center / cover no-repeat;
+  background: url(https://images.pexels.com/photos/14231678/pexels-photo-14231678.jpeg?cs=srgb&dl=pexels-bylukemiller-14231678.jpg&fm=jpg) center center / cover no-repeat;
   filter: brightness(0.65) contrast(1.1);
   transform: scale(1.12);
   animation: cinematic-arrive 3.2s ease-out forwards;
@@ -1058,7 +1058,7 @@ img {
 /* NORTHLINE HERO IMAGE UPDATE */
 
 .hero-image {
- background-image: url("https://images.pexels.com/photos/6969032/pexels-photo-6969032.jpeg");
+ background-image: url(https://images.pexels.com/photos/14231678/pexels-photo-14231678.jpeg?cs=srgb&dl=pexels-bylukemiller-14231678.jpg&fm=jpg);
   background-position: center center;
   background-size: cover;
   filter: brightness(1.15);
