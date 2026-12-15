@@ -184,24 +184,27 @@ img {
 .light-sweep {
   position: absolute;
   z-index: 3;
-  top: -20%;
+  top: 29%;
   left: -45%;
   width: 24%;
-  height: 145%;
+  height: 39%;
   opacity: 0;
   transform: skewX(-17deg);
+
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(255,255,255,0.02) 20%,
-    rgba(255,255,255,0.28) 48%,
-    rgba(255,255,255,0.85) 50%,
-    rgba(255,255,255,0.25) 53%,
-    rgba(255,255,255,0.02) 80%,
+    rgba(255,255,255,0.03) 20%,
+    rgba(255,255,255,0.28) 45%,
+    rgba(255,255,255,0.95) 50%,
+    rgba(255,255,255,0.28) 55%,
+    rgba(255,255,255,0.03) 80%,
     transparent 100%
   );
-  filter: blur(7px);
+
+  filter: blur(5px);
   pointer-events: none;
+
   animation: light-travel 3.1s ease-in-out 0.7s forwards;
 }
 
@@ -209,6 +212,7 @@ img {
   content: "";
   position: absolute;
   inset: 0;
+
   background: linear-gradient(
     90deg,
     transparent,
