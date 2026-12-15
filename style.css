@@ -1103,3 +1103,33 @@ img {
   }
 
 }
+/* NORTHLINE HERO IMAGE UPDATE */
+
+.hero-image {
+  background-image: url("https://images.pexels.com/photos/261986/pexels-photo-261986.jpeg?auto=compress&dpr=1&h=750&w=1260");
+  background-position: center center;
+  background-size: cover;
+  filter: brightness(1.15);
+}
+
+/* Keep the moving reflection on the car */
+
+.light-sweep {
+  top: 34%;
+  left: -45%;
+  width: 22%;
+  height: 32%;
+  filter: blur(5px);
+  animation: light-travel 3.1s ease-in-out 0.7s forwards;
+}
+
+@media (max-width: 700px) {
+  .hero-image {
+    background-position: center center;
+  }
+
+  .light-sweep {
+    top: 38%;
+    height: 25%;
+  }
+}
