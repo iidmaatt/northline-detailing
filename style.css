@@ -155,9 +155,7 @@ img {
 .hero-image {
   position: absolute;
   inset: 0;
-  background-image: url("https://images.pexels.com/photos/261986/pexels-photo-261986.jpeg?auto=compress&dpr=1&h=750&w=1260");
-  background-position: center center;
-  background-size: cover;
+  background: url("https://images.pexels.com/photos/6969032/pexels-photo-6969032.jpeg?cs=srgb&dl=pexels-svjae-6969032.jpg&fm=jpg") center center / cover no-repeat;
   filter: brightness(0.65) contrast(1.1);
   transform: scale(1.12);
   animation: cinematic-arrive 3.2s ease-out forwards;
