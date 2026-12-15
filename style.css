@@ -1056,33 +1056,3 @@ img {
   background-size: cover;
   filter: brightness(1.15);
 }
-/* NORTHLINE SVG REFLECTION */
-
-.hero-reflection {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  pointer-events: none;
-  overflow: hidden;
-  opacity: 1;
-}
-
-.hero-reflection svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  filter: blur(7px);
-  transform: translateX(-110%);
-  animation: reflection-move 3.1s ease-in-out 0.7s forwards;
-}
-
-@keyframes reflection-move {
-  0% {
-    transform: translateX(-110%);
-  }
-  100% {
-    transform: translateX(110%);
-  }
-}
